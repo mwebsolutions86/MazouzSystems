@@ -16,7 +16,7 @@ export function Scene() {
         <color attach="background" args={['#000000']} />
         <Suspense fallback={null}>
           <NexusParticles />
-          <EffectComposer disableNormalPass multisampling={0}>
+          <EffectComposer enableNormalPass={false} multisampling={0}>
             <Bloom
               luminanceThreshold={0.1}
               mipmapBlur
